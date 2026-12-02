@@ -839,5 +839,40 @@
     "revisions": [
       "Added camera zoom option (Settings > Graphics > Zoom)"
     ]
+  },
+  {
+    "version": "2.9.0",
+    "revisions": [
+      "Updated libraries",
+      "Updated home page",
+      "Fixed camera zoom bug",
+      "Fixed UI scale bug",
+      "Fixed duplicate player bug"
+    ]
+  },
+  {
+    "version": "2.9.1",
+    "revisions": [
+      "Optimize collision detection"
+    ]
+  },
+  {
+    "version": "2.9.2",
+    "revisions": [
+      "Improved rendering performance",
+      "Improved rope animation"
+    ]
+  },
+  {
+    "version": "2.9.3",
+    "revisions": [
+      "Fixed low FPS bug"
+    ]
+  },
+  {
+    "version": "2.9.4",
+    "revisions": [
+      "Fixed level editor cube deletion bug while rotating"
+    ]
   }
 ]
