@@ -981,7 +981,16 @@
       "Added clean thumbnails setting",
       "Added drawing fast build mode",
       "Added FPS cap setting",
-      "Added level caching"
+      "Added level caching",
+      "Fixed putty bug",
+      "Fixed player names not showing in multiplayer"
+    ]
+  },
+  {
+    "version": "2.9.4-m1.3.1",
+    "revisions": [
+      "Fixed level caching",
+      "Added drag-and-drop to level editor"
     ]
   }
 ]
