@@ -1,0 +1,19 @@
+{
+  "levels": [
+    {
+      "title": "Teleporty HARD",
+      "author": "Swan & Lord Poginstine",
+      "path": "json/Teleporty HARD (7).json"
+    },
+    {
+      "title": "Bounce Snake",
+      "author": "Adam",
+      "path": "json/Bounce Snake.json"
+    },
+    {
+      "title": "All Around",
+      "author": "Adam",
+      "path": "json/All Around.json"
+    }
+  ]
+}

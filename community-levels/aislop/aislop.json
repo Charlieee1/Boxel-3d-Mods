@@ -19,6 +19,11 @@
       "title": "Prism Ascent",
       "author": "Claude with Adam's prompting",
       "path": "json/Prism_Ascent.json"
+    },
+    {
+      "title": "Helix Hell",
+      "author": "Claude with Adam's prompting",
+      "path": "json/Helix Hell.json"
     }
   ]
 }

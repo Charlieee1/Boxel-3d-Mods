@@ -6,11 +6,6 @@
       "path": "json/(((((((((((The Shrouded Ascent (81).json"
     },
     {
-      "title": "Teleporty HARD",
-      "author": "Swan & Lord Poginstine",
-      "path": "json/Teleporty HARD (7).json"
-    },
-    {
       "title": ".Rock Climber 3",
       "author": "Defenders",
       "path": "json/Rock Climber 3.json"
@@ -19,6 +14,11 @@
       "title": "......There And Back Again",
       "author": "Swan",
       "path": "json/There And Back Again (26).json"
+    },
+    {
+      "title": "The Tower of Hell",
+      "author": "outerbound",
+      "path": "json/The Tower of Hell.json"
     },
     {
       "title": "TAS Precision",

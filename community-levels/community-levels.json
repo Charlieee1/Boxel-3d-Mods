@@ -278,6 +278,11 @@
       "path": "json/stickness.json"
     },
     {
+      "title": "Modded boxel 3d test 1",
+      "author": "Green-is-sam",
+      "path": "json/Modded boxel 3d test 1.json"
+    },
+    {
       "title": "Up & Up",
       "author": "Unknown",
       "path": "json/Up & Up.json"
@@ -331,6 +336,21 @@
       "title": "Charlie+Adam",
       "author": "Adam & Charlieee1",
       "path": "json/Charlie+Adam.json"
+    },
+    {
+      "title": "Rainbow Launcher",
+      "author": "Insert Cool Name",
+      "path": "json/Rainbow Launcher.json"
+    },
+    {
+      "title": "Spaceship",
+      "author": "Insert Cool Name",
+      "path": "json/Spaceship.json"
+    },
+    {
+      "title": "Spaceship ver 2",
+      "author": "Insert Cool Name",
+      "path": "json/Spaceship ver 2.json"
     },
     {
       "title": "Mobile level",
@@ -523,6 +543,11 @@
       "path": "json/Operation Hop.json"
     },
     {
+      "title": "Imma Falling",
+      "author": "Insert Cool Name",
+      "path": "json/Imma Falling1.json"
+    },
+    {
       "title": "Bloxel Dropper: Level 1",
       "author": "Norseman",
       "path": "json/Bloxel Dropper_ Level 1.json"
@@ -541,11 +566,6 @@
       "title": "space hopper",
       "author": "Green-is-sam",
       "path": "json/space hopper.json"
-    },
-    {
-      "title": "Only Up",
-      "author": "Majesticcss",
-      "path": "json/Only Up (1).json"
     },
     {
       "title": "Curves & Gravity",
@@ -591,6 +611,11 @@
       "title": "Halfpipe Hopper",
       "author": "Green-is-sam",
       "path": "json/Halfpipe Hopper.json"
+    },
+    {
+      "title": "Spaceship",
+      "author": "Insert Cool Name",
+      "path": "json/Spaceship_ver_2.json"
     },
     {
       "title": "The Teleporter",
@@ -751,6 +776,11 @@
       "title": "level 30",
       "author": "Ember",
       "path": "json/level 30 (1).json"
+    },
+    {
+      "title": "junsie hates homework",
+      "author": "Canada22",
+      "path": "json/junsie hates homework.json"
     },
     {
       "title": "unc's playground",

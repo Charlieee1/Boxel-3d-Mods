@@ -21,16 +21,6 @@
       "path": "json/claustrophobia.json"
     },
     {
-      "title": "stravick",
-      "author": "Ember",
-      "path": "json/stravick.json"
-    },
-    {
-      "title": "My Level lol",
-      "author": "Unknown",
-      "path": "json/My_Level_lol_1.json"
-    },
-    {
       "title": "Increasing Difficulty",
       "author": "iRhedd",
       "path": "json/Increasing Difficulty.json"
@@ -56,25 +46,10 @@
       "path": "json/Unstable_Sentry.json"
     },
     {
-      "title": "Level 1 Superbuffed",
-      "author": "Swan",
-      "path": "json/Level 1 Superbuffed.json"
-    },
-    {
-      "title": "Level 1 Extra Hard",
-      "author": "Swan",
-      "path": "json/Level 1 Extra Hard.json"
-    },
-    {
-      "title": "My Level #50",
+      "title": "Bounce Spider",
       "author": "Unknown",
-      "path": "json/My_Level_50.json"
-    },
-    {
-      "title": "Bounce Snake",
-      "author": "Adam",
-      "path": "json/Bounce Snake.json"
-    },
+      "path": "json/Bounce Spider.json"
+    }
     {
       "title": "Climb and slide",
       "author": "Majesticcss",
@@ -89,11 +64,6 @@
       "title": "Clockwork Platforms",
       "author": "Defenders",
       "path": "json/Clockwork Platforms.json"
-    },
-    {
-      "title": "Crumbling Temple v1",
-      "author": "Unknown",
-      "path": "json/Crumbling Temple v1.json"
     },
     {
       "title": "Down, Up, Swing",

@@ -1,0 +1,34 @@
+{
+  "levels": [
+    {
+      "title": "stravick",
+      "author": "Ember",
+      "path": "json/stravick.json"
+    },
+    {
+      "title": "My Level lol",
+      "author": "Unknown",
+      "path": "json/My_Level_lol_1.json"
+    },
+    {
+      "title": "My Level #50",
+      "author": "Unknown",
+      "path": "json/My_Level_50.json"
+    },
+    {
+      "title": "Only Up",
+      "author": "Majesticcss",
+      "path": "json/Only Up (1).json"
+    },
+    {
+      "title": "Level 1 Superbuffed",
+      "author": "Swan",
+      "path": "json/Level 1 Superbuffed.json"
+    },
+    {
+      "title": "Level 1 Extra Hard",
+      "author": "Swan",
+      "path": "json/Level 1 Extra Hard.json"
+    }
+  ]
+}

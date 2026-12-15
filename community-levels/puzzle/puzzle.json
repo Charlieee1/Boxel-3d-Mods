@@ -206,6 +206,11 @@
       "path": "json/guesser (1).json"
     },
     {
+      "title": "Crumbling Temple v1",
+      "author": "Unknown",
+      "path": "json/Crumbling Temple v1.json"
+    },
+    {
       "title": "((((((((((Escape Room 2",
       "author": "Unknown",
       "path": "json/((((((((((Escape Room 2.json"
@@ -219,6 +224,11 @@
       "title": ".THROUGH",
       "author": "Unknown",
       "path": "json/THROUGH (1).json"
+    },
+    {
+      "title": "Cornerboosting gimmicks",
+      "author": "Swan",
+      "path": "json/Cornerboosting gimmicks.json"
     },
     {
       "title": "~~~~~~~~~~~~~~Glitch physics",
