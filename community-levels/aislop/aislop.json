@@ -24,6 +24,26 @@
       "title": "Helix Hell",
       "author": "Claude with Adam's prompting",
       "path": "json/Helix Hell.json"
+    },
+    {
+      "title": "Rooftop Courier",
+      "author": "Claude with Charlieee1's prompting",
+      "path": "json/Rooftop Courier.json"
+    },
+    {
+      "title": "Topsy Turvy",
+      "author": "Claude with Charlieee1's prompting",
+      "path": "json/Topsy Turvy.json"
+    },
+    {
+      "title": "Rabbit Hole",
+      "author": "Claude with Charlieee1's prompting",
+      "path": "json/Rabbit Hole.json"
+    },
+    {
+      "title": "Crate Expectations",
+      "author": "Claude with Charlieee1's prompting",
+      "path": "json/Crate Expectations.json"
     }
   ]
 }
