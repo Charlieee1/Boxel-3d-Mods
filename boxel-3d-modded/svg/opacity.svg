@@ -1,6 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18">
-  <g id="opacity" transform="translate(-111 -383.2)">
-    <circle cx="7" cy="7" r="7" transform="translate(113 385.2)" fill="none" stroke="#fff" stroke-linejoin="round" stroke-width="2"/>
-    <path d="M0,0V14" transform="translate(120 385.2)" fill="none" stroke="#fff" stroke-dasharray="2 2" stroke-width="2"/>
+  <defs>
+    <clipPath id="opacity-inside"><rect x="4" y="4" width="6" height="6"/></clipPath>
+    <clipPath id="opacity-outside"><path d="M0,0H18V18H0ZM4,4V10H10V4Z" clip-rule="evenodd"/></clipPath>
+  </defs>
+  <g id="opacity">
+    <rect x="3" y="3" width="8" height="8" fill="none" stroke="#fff" stroke-linejoin="round" stroke-width="2"/>
+    <rect x="7" y="7" width="8" height="8" fill="none" stroke="#fff" stroke-linejoin="round" stroke-width="2" clip-path="url(#opacity-outside)"/>
+    <rect x="7" y="7" width="8" height="8" fill="none" stroke="#fff" stroke-opacity="0.5" stroke-linejoin="round" stroke-width="2" clip-path="url(#opacity-inside)"/>
   </g>
 </svg>

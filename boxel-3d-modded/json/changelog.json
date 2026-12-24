@@ -992,5 +992,43 @@
       "Fixed level caching",
       "Added drag-and-drop to level editor"
     ]
+  },
+  {
+    "version": "2.9.4-m1.4.0",
+    "revisions": [
+      "Fixed multiselection colour property modification",
+      "Fixed fast build bug",
+      "Fixed centre snap bugs",
+      "Fixed chain bug",
+      "Fixed grid bug",
+      "Fixed modified player pos/rotation bug",
+      "Fixed bug with hitboxes not showing",
+      "Fixed bug with hitboxes not being properly updated",
+      "Fixed bug with play button resetting level in editor",
+      "Fixed duplication bug",
+      "Fixed rotation snap",
+      "Fixed putty centre snap",
+      "Improved main level editor menu buttons",
+      "Added arrow keys controls to level editor",
+      "Added gravity property to levels",
+      "Added detailed block properties menu",
+      "Added platformer friction",
+      "Added proper block intangibility",
+      "Added saved object groups",
+      "Added object groups",
+      "Added descriptions for level editor commands",
+      "Added direction block properties",
+      "Added level editor layers",
+      "Added deleting blocks functionality to fast build",
+      "Added teleport block visualizer",
+      "Added level editor reset state command",
+      "Added ability to play level with level editor camera",
+      "Added rotation pivot snap",
+      "Added new snap mode - vertex-edge",
+      "Added extra level export options",
+      "Added play level buttons to level editor main menu",
+      "Added shrink/grow block support",
+      "Added player position arc trace"
+    ]
   }
 ]
